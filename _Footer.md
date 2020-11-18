@@ -1,0 +1,1 @@
+&copy; Geoffrey Rowland 2020
